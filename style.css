@@ -1,0 +1,143 @@
+@import url("https://fonts.googleapis.com/css2?family=Overpass:wght@400;700&display=swap");
+
+* {
+  margin: 0px;
+  padding: 0px;
+  box-sizing: border-box;
+}
+
+html {
+  font-size: 15px;
+}
+
+body {
+  padding: 20px;
+  background-color: black;
+  height: 100vh;
+  display: flex;
+  justify-content: flex-start;
+  align-items: flex-start;
+  font-family: "Overpass", sans-serif;
+}
+
+.main-container {
+  margin: 0 auto;
+  border-radius: 15px;
+  background-image: linear-gradient(
+    to top,
+    hsl(216, 12%, 8%),
+    hsl(213, 19%, 18%)
+  );
+  padding: 20px;
+  height: 250px;
+  width: 250px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.image,
+.rate {
+  width: 30px;
+  height: 30px;
+  background-color: hsla(217, 12%, 63%, 0.2);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border-radius: 50%;
+}
+
+.rate-section {
+  display: flex;
+  justify-content: space-evenly;
+}
+
+h2,
+p,
+.rate {
+  color: white;
+}
+
+p,
+.rate {
+  font-size: 0.8rem;
+  color: hsl(217, 12%, 63%);
+}
+
+.rate:hover {
+  cursor: pointer;
+  background-color: hsl(25, 97%, 53%);
+  color: hsl(216, 12%, 8%);
+}
+
+.rate:active {
+  background-color: white;
+}
+
+button {
+  height: 30px;
+  border-radius: 15px;
+  font-size: 0.9rem;
+  border: none;
+  background-color: hsl(25, 97%, 53%);
+  font-weight: 400;
+  color: hsl(216, 12%, 8%);
+}
+
+button:hover {
+  cursor: pointer;
+  background-color: white;
+  color: hsl(216, 12%, 8%);
+}
+
+button:active {
+  background-color: hsl(25, 97%, 53%);
+}
+
+.rate-active {
+  background-color: white;
+  color: hsl(216, 12%, 8%);
+}
+
+.rate-declaration {
+  color: hsl(25, 97%, 53%);
+}
+
+.thank-you-statement {
+  opacity: 0.8;
+}
+
+.rate-declaration {
+  width: 150px;
+  height: 18px;
+  background-color: hsla(217, 12%, 63%, 0.2);
+  line-height: 18px;
+  border-radius: 10px;
+  font-size: 0.75rem;
+  opacity: 0.95;
+}
+
+@media (min-width: 576px) {
+  body {
+    padding: 0px;
+    align-items: center;
+    justify-content: center;
+  }
+
+  .main-container {
+    margin: 0px;
+    width: 300px;
+    height: 300px;
+    gap: 20px;
+  }
+
+  .rate-declaration {
+    width: 150px;
+    height: 20px;
+    background-color: hsla(217, 12%, 63%, 0.2);
+    line-height: 20px;
+    border-radius: 10px;
+    font-size: 0.75rem;
+    opacity: 0.95;
+  }
+}
